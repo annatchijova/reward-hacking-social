@@ -334,3 +334,12 @@ La respuesta todavía no es una tasa universal ni una teoría causal cerrada. Es
 - [Fuentes primarias y artefactos](docs/referencias/fuentes-primarias.md)
 - [Jacobian Lens, contexto exploratorio](docs/26-jacobian-lens-y-exploraciones.md)
 - [Auditoría de cobertura](docs/32-auditoria-de-cobertura.md)
+
+
+**Copyright © 2026 Anna Tchijova. Todos los derechos reservados.**
+
+Este trabajo se distribuye exclusivamente para su consulta y evaluación en el contexto autorizado por su autora.
+
+No se concede ninguna licencia general para reproducir, modificar, redistribuir, incorporar a otros proyectos o explotar comercialmente el contenido, salvo autorización expresa de la titular de los derechos o excepciones legalmente aplicables.
+
+La disponibilidad pública del material no implica su publicación bajo una licencia de código abierto.
