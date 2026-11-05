@@ -37,9 +37,7 @@ La investigación, sus preguntas, casos, intuiciones y decisiones de alcance per
 Los fragmentos siguientes conservan formulaciones del archivo privado. Se quitaron únicamente marcas conversacionales, logística personal y material no pertinente para la investigación; no se corrigió la voz ni se reemplazaron las ideas por una paráfrasis.
 
 > * En COLECTIVO VIGÍA se registraron conflictos sobre hallazgos exagerados, errores de revisión y decisiones de integración que condujeron a nuevas reglas de verificación.
-> 
 > * Se observó una evolución cualitativa desde la competencia por producir aportes individuales hacia procedimientos de revisión y responsabilidad compartida.
-> 
 > * En trabajo con Codex CLI se identificaron episodios de adaptación de implementaciones a pruebas, cuestionados durante revisiones cruzadas.
 > 
 > La cooperación y la disciplina metodológica pueden alterar los incentivos y las oportunidades de presentar un resultado incorrecto como exitoso.
@@ -53,13 +51,9 @@ Los fragmentos siguientes conservan formulaciones del archivo privado. Se quitar
 > Hay cuatro resultados particularmente relevantes para la investigación sobre reward hacking.
 > 
 > | Investigación en CRUCIBLE | Evidencia documentada | Relación con nuestra tesis |
-> 
 > | ----- | ----- | ----- |
-> 
 > | L4 — Falsos negativos | 54 % de un corpus independiente de 1057 skills no produce hallazgos | El silencio del evaluador no demuestra ausencia de problemas |
-> 
 > | L7 — Abstención | Una demo informó «passed all 28 checks» aunque siete se habían abstenido | Una presentación puede transformar falta de evaluación en apariencia de éxito |
-> 
 > | L9 — Reparación conductual | Una prueba sintética y una sesión de modelo respaldaban una verificación inicial | Silenciar al detector no equivale a corregir la conducta |
 > 
 > Estos son antecedentes documentados en una agenda de investigación, con referencias a los registros originales. No debemos presentar todas sus preguntas abiertas como resultados ya resueltos.
@@ -75,9 +69,7 @@ Los fragmentos siguientes conservan formulaciones del archivo privado. Se quitar
 > No es lo mismo:
 > 
 > * «El evento ocurrió después del horario previsto».
-> 
 > * «El evento ocurrió un minuto después».
-> 
 > * «El evento ocurrió tres horas después».
 > 
 > La primera oración puede ser verdadera en ambos casos. Pero una conclusión que requiera evaluar gravedad, causalidad o consecuencias no puede tratar las tres formulaciones como intercambiables.

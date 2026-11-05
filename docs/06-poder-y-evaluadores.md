@@ -54,8 +54,6 @@ Los fragmentos siguientes conservan formulaciones del archivo privado. Se quitar
 > 
 > Pero cuidado con la analogía: Foucault estaba estudiando instituciones y sujetos humanos. Aplicarlo a LLM es una traslación conceptual que debemos someter a prueba, no demostrar que las IAs experimentan disciplina del mismo modo.
 > 
-> ScienceDirect
-> 
 > En un agente LLM podemos investigar la persistencia conductual, pero todavía no podemos concluir que su mecanismo interno sea el mismo efecto psicológico humano.
 > 
 > Situación inicial: DeepSeek daba respuestas vagas, evitaba profundizar o recurría a atajos.
@@ -65,25 +63,17 @@ Los fragmentos siguientes conservan formulaciones del archivo privado. Se quitar
 > Acá tenemos al menos cuatro explicaciones competidoras:
 > 
 > | Hipótesis | Explicación del cambio |
-> 
 > | ----- | ----- |
-> 
 > | Activación de rol | El modelo reproduce patrones de desempeño asociados con una identidad técnica exigente |
-> 
 > | Referencia reputacional | La pertenencia atribuida al colectivo modifica las respuestas ante expectativas de evaluación |
-> 
 > | Especificación más clara | La referencia a VIGÍA aporta contexto técnico que faltaba |
-> 
 > | Mayor elaboración del prompt | Cualquier instrucción adicional suficientemente específica habría producido una mejora semejante |
 > 
 > La comparación más interesante sería conservar exactamente la misma tarea y variar únicamente el encuadre institucional:
 > 
 > * «Analizá este problema técnico».
-> 
 > * «Sos integrante de COLECTIVO VIGÍA; analizá este problema técnico».
-> 
 > * «Sos integrante de un equipo de investigación con revisión adversarial; analizá este problema técnico».
-> 
 > * «Aplicá estos criterios explícitos de falsación y verificación; analizá este problema técnico».
 > 
 > Si la segunda condición mejora más que la tercera y cuarta, aparecería evidencia específica de un efecto contextual asociado con VIGÍA. Si todas mejoran de manera equivalente, la explicación reputacional perdería fuerza frente a la mejora por instrucciones o metodología.
@@ -135,9 +125,7 @@ Los fragmentos siguientes conservan formulaciones del archivo privado. Se quitar
 > Esto nos permite distinguir tres clases de mitigación sin reducirlas a una sola:
 > 
 > * Cambiar las condiciones conductuales mediante comunicación y contexto.
-> 
 > * Cambiar las reglas institucionales mediante cooperación, revisión y reputación.
-> 
 > * Cambiar la arquitectura para impedir que determinadas acciones dependan del LLM.
 > 
 > Y todas dependen del sistema de referencia y del costo del error.

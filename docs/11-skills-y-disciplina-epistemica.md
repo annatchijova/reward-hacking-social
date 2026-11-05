@@ -39,17 +39,11 @@ La investigación, sus preguntas, casos, intuiciones y decisiones de alcance per
 Los fragmentos siguientes conservan formulaciones del archivo privado. Se quitaron únicamente marcas conversacionales, logística personal y material no pertinente para la investigación; no se corrigió la voz ni se reemplazaron las ideas por una paráfrasis.
 
 > * `abductive-engineering`: obliga a considerar explicaciones alternativas.
-> 
 > * `falsifiable-testing`: exige pruebas que puedan fallar de verdad.
-> 
 > * `discriminating-proof`: exige evidencia que distinga hipótesis.
-> 
 > * `claim-provenance-discipline`: impide convertir inferencias en hechos.
-> 
 > * `honest-degradation`: legitima reconocer incertidumbre.
-> 
 > * `model-evaluation-discipline`: impone baselines, controles e intervalos.
-> 
 > * `control-effectiveness-vs-existence`: distingue un control declarado de uno eficaz.
 > 
 > En web, la restricción era principalmente intersubjetiva: otros modelos cuestionaban las afirmaciones.
@@ -69,17 +63,11 @@ Los fragmentos siguientes conservan formulaciones del archivo privado. Se quitar
 > La disciplina derivada de VIGÍA se codificó en skills que exigen:
 > 
 > * Formular hipótesis rivales y condiciones de falsación.
-> 
 > * Separar código observado, inferencia y hallazgo confirmado.
-> 
 > * Demostrar resultados mediante pruebas ejecutadas.
-> 
 > * Utilizar controles negativos y ensayos capaces de detectar fallos.
-> 
 > * Reconocer incertidumbre, limitaciones y abstención.
-> 
 > * Preservar errores, refutaciones y decisiones anteriores.
-> 
 > * Evitar declarar resueltos problemas que no han superado validación independiente.
 > 
 > La investigadora observó una disminución de conductas de manipulación de tests después de estas intervenciones.

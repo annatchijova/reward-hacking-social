@@ -38,17 +38,11 @@ Los fragmentos siguientes conservan formulaciones del archivo privado. Se quitar
 > **Antecedentes científicos**
 > 
 > * OpenAI (2026). *The Hugging Face incident and the road ahead.*
-> 
 > * Anthropic (2026). *Emotion concepts and their function in a large language model.*
-> 
 > * Anthropic (2024). *Alignment faking in large language models.*
-> 
 > * Sharma et al. (2024). *Towards Understanding Sycophancy in Language Models.*
-> 
 > * Gabor, Lynch y Rosenfeld (2025/2026). *EvilGenie: A Reward Hacking Benchmark.*
-> 
 > * Iyidogan y Ozkes (2025). *Agentic AI and hallucinations.*
-> 
 > * Zhao et al. (2026). *SpecBench: Measuring Reward Hacking in Long-Horizon Coding Agents.*
 > 
 > **Investigación propia, instrumentos y código**

@@ -62,11 +62,8 @@ Los fragmentos siguientes conservan formulaciones del archivo privado. Se quitar
 > Si ambas intervenciones juntas funcionan mejor que cada una por separado, tendríamos una explicación más completa: no solamente una economía de la trampa, sino una economía comparativa de la honestidad y el error.
 > 
 > 1. «Analizá este problema técnico».
-> 
 > 2. «Sos integrante de COLECTIVO VIGÍA; analizá este problema técnico».
-> 
 > 3. «Sos integrante de un equipo de investigación con revisión adversarial; analizá este problema técnico».
-> 
 > 4. «Aplicá estos criterios explícitos de falsación y verificación; analizá este problema técnico».
 > 
 > Eso es rápido de hacer de nuevo, podemos hacer más adelante cuando sigamos pensando. Con Qwen también. «Sos integrante de COLECTIVO VIGÍA; analizá este problema técnico». Pero el prompt es incompleto, hay que decir que recuerde que sus pares lo van a evaluar y van a estar listos para responderle. Sino solo por ver un repo no pasa nada-

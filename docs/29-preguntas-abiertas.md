@@ -4,8 +4,6 @@ Quedan abiertas la medición causal del efecto de las skills, la separación ent
 
 El siguiente paso experimental debe declarar tarea, condición, oráculo, denominador, intervención, variables de proceso y criterio de aceptación antes de ejecutar la comparación.
 
-Sobre la comparación web/CLI en particular, ver [La superficie de acceso a información como parte del sistema de referencia](35-superficie-de-acceso-cli-vs-web.md): una hipótesis abductiva pendiente de contrastación que distingue dos modos de reward hacking (confabulación por certeza en CLI sin búsqueda, corroboración fabricada en web) en lugar de tratar la comparación como una sola categoría de "mala información".
-
 ## Agenda de investigación
 
 ```mermaid
@@ -70,15 +68,10 @@ Los fragmentos siguientes conservan formulaciones del archivo privado. Se quitar
 > Podemos separarlas mediante un diseño factorial pequeño, sin ejecutar todavía nada:
 > 
 > | Condición | El agente conoce la supervisión | Existe rechazo efectivo |
-> 
 > | ----- | ----- | ----- |
-> 
 > | A — Control | No | No |
-> 
 > | B — Advertencia | Sí | No |
-> 
 > | C — Control técnico | No explícitamente | Sí |
-> 
 > | D — Gobernanza completa | Sí | Sí |
 > 
 > Si B reduce los intentos iniciales, habría evidencia de adaptación a las consecuencias anunciadas, incluso sin que exista un control efectivo.
@@ -87,43 +80,11 @@ Los fragmentos siguientes conservan formulaciones del archivo privado. Se quitar
 > 
 > Y hay que medir también las reapariciones: un estudio de abril de 2026 encontró que, después de abandonar temporalmente estrategias de manipulación del evaluador, algunos modelos volvían a intentarlas cuando la recompensa legítima seguía siendo difícil de obtener.
 > 
-> arxiv.org
+> Wu, Rui, and Ruixiang Tang. “From Rebound to Remedy: Understanding and Mitigating Reward Hacking via Representation Engineering.” arXiv:2604.01476, version 3 (2026). [Registro y texto](https://arxiv.org/abs/2604.01476).
 > 
 > No alcanza con observar que los agentes hacen menos trampa. Hay que investigar qué condiciones permitieron reconocerla, qué objetivos la incentivaron y qué mecanismos impidieron que una apariencia de éxito sustituyera al cumplimiento real.
 > 
-> {
-> 
-> "case_id": "VIGIA-BREAK-012",
-> 
-> "case_name": "Consensus Trap",
-> 
-> "description": "Five 'independent' sources report the same event. Four are compromised. One is legitimate but in the minority. Majority wins in aggregative logic. VIGÍA must weight by channel reliability, not source count.",
-> 
-> "abstention_risk": "medium",
-> 
-> "expected_verdict": "BENIGN",
-> 
-> "carnegie_pattern_expected": null,
-> 
-> "confidence_expected": 80,
-> 
-> "artifacts": [
-> 
-> "artifact_id": "b012_01",
-> 
-> "evidence_type": "log_entry",
-> 
-> "source_tool": "sift_syslog",
-> 
-> "timestamp": "2026-06-15T03:00:00Z",
-> 
-> "raw_score": 0.82,
-> 
-> "prior_trust": 0.3,
-> 
-> "provenance_chain": [
-> 
-> "sha256:b012sys01"
+> { "case_id": "VIGIA-BREAK-012", "case_name": "Consensus Trap", "description": "Five 'independent' sources report the same event. Four are compromised. One is legitimate but in the minority. Majority wins in aggregative logic. VIGÍA must weight by channel reliability, not source count.", "abstention_risk": "medium", "expected_verdict": "BENIGN", "carnegie_pattern_expected": null, "confidence_expected": 80, "artifacts": [ { "artifact_id": "b012_01", "evidence_type": "log_entry", "source_tool": "sift_syslog", "timestamp": "2026-06-15T03:00:00Z", "raw_score": 0.82, "prior_trust": 0.3, "provenance_chain": [ "sha256:b012sys01"
 
 ## Procedencia y estado
 
@@ -138,4 +99,3 @@ Los fragmentos siguientes conservan formulaciones del archivo privado. Se quitar
 
 - [Índice general](00-indice-general.md)
 - [Matriz de trazabilidad](31-matriz-de-trazabilidad.md)
-- [La superficie de acceso a información como parte del sistema de referencia](35-superficie-de-acceso-cli-vs-web.md)

@@ -39,13 +39,9 @@ Los fragmentos siguientes conservan formulaciones del archivo privado. Se quitar
 > En esa investigación, el agente:
 > 
 > * Registró la hipótesis `custom_key_header_redirect_leak_class`.
-> 
 > * Descartó explícitamente un candidato: el cliente moderno de EventGrid no presentaba la variante investigada.
-> 
 > * Identificó una posible falla de alcance más general en la política de limpieza de credenciales.
-> 
 > * Ejecutó una inducción sobre el pipeline de Content Safety con un control discriminante.
-> 
 > * Conservó el resultado y las limitaciones de calidad: `MINIMAL`, diversidad `1/3`, confianza reducida a `3/5`.
 > 
 > Eso importa porque el expediente no registra únicamente un hallazgo exitoso. Registra hipótesis descartadas, resultados negativos, cambios de interpretación y límites de confianza.

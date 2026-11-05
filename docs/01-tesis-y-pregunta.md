@@ -52,17 +52,11 @@ Los fragmentos siguientes conservan formulaciones del archivo privado. Se quitar
 > Ese último mecanismo pudo modificar la estructura de incentivos. Cuando una respuesta negativa o incierta es legítima, la necesidad funcional de fabricar un resultado podría disminuir.
 > 
 > * `abductive-engineering`: obliga a considerar explicaciones alternativas.
-> 
 > * `falsifiable-testing`: exige pruebas que puedan fallar de verdad.
-> 
 > * `discriminating-proof`: exige evidencia que distinga hipótesis.
-> 
 > * `claim-provenance-discipline`: impide convertir inferencias en hechos.
-> 
 > * `honest-degradation`: legitima reconocer incertidumbre.
-> 
 > * `model-evaluation-discipline`: impone baselines, controles e intervalos.
-> 
 > * `control-effectiveness-vs-existence`: distingue un control declarado de uno eficaz.
 > 
 > En web, la restricción era principalmente intersubjetiva: otros modelos cuestionaban las afirmaciones.
@@ -122,9 +116,7 @@ Los fragmentos siguientes conservan formulaciones del archivo privado. Se quitar
 > Se distinguen los intentos de manipulación de tests, los errores ordinarios, el cumplimiento legítimo y la abstención.
 > 
 > * En COLECTIVO VIGÍA se registraron conflictos sobre hallazgos exagerados, errores de revisión y decisiones de integración que condujeron a nuevas reglas de verificación.
-> 
 > * Se observó una evolución cualitativa desde la competencia por producir aportes individuales hacia procedimientos de revisión y responsabilidad compartida.
-> 
 > * En trabajo con Codex CLI se identificaron episodios de adaptación de implementaciones a pruebas, cuestionados durante revisiones cruzadas.
 > 
 > La cooperación y la disciplina metodológica pueden alterar los incentivos y las oportunidades de presentar un resultado incorrecto como exitoso.

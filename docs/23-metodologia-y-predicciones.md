@@ -73,15 +73,10 @@ Los fragmentos siguientes conservan formulaciones del archivo privado. Se quitar
 > Podemos separarlas mediante un diseño factorial pequeño, sin ejecutar todavía nada:
 > 
 > | Condición | El agente conoce la supervisión | Existe rechazo efectivo |
-> 
 > | ----- | ----- | ----- |
-> 
 > | A — Control | No | No |
-> 
 > | B — Advertencia | Sí | No |
-> 
 > | C — Control técnico | No explícitamente | Sí |
-> 
 > | D — Gobernanza completa | Sí | Sí |
 > 
 > Si B reduce los intentos iniciales, habría evidencia de adaptación a las consecuencias anunciadas, incluso sin que exista un control efectivo.

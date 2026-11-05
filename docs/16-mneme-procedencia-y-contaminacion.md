@@ -51,9 +51,7 @@ Los fragmentos siguientes conservan formulaciones del archivo privado. Se quitar
 > No es lo mismo:
 > 
 > * «El evento ocurrió después del horario previsto».
-> 
 > * «El evento ocurrió un minuto después».
-> 
 > * «El evento ocurrió tres horas después».
 > 
 > La primera oración puede ser verdadera en ambos casos. Pero una conclusión que requiera evaluar gravedad, causalidad o consecuencias no puede tratar las tres formulaciones como intercambiables.

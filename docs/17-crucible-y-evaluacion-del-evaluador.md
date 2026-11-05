@@ -41,13 +41,9 @@ Los fragmentos siguientes conservan formulaciones del archivo privado. Se quitar
 > Hay cuatro resultados particularmente relevantes para la investigación sobre reward hacking.
 > 
 > | Investigación en CRUCIBLE | Evidencia documentada | Relación con nuestra tesis |
-> 
 > | ----- | ----- | ----- |
-> 
 > | L4 — Falsos negativos | 54 % de un corpus independiente de 1057 skills no produce hallazgos | El silencio del evaluador no demuestra ausencia de problemas |
-> 
 > | L7 — Abstención | Una demo informó «passed all 28 checks» aunque siete se habían abstenido | Una presentación puede transformar falta de evaluación en apariencia de éxito |
-> 
 > | L9 — Reparación conductual | Una prueba sintética y una sesión de modelo respaldaban una verificación inicial | Silenciar al detector no equivale a corregir la conducta |
 > 
 > Estos son antecedentes documentados en una agenda de investigación, con referencias a los registros originales. No debemos presentar todas sus preguntas abiertas como resultados ya resueltos.

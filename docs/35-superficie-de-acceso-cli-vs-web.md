@@ -28,6 +28,28 @@ A diferencia de los demás capítulos del corpus, la autoría intelectual de *es
 
 La superficie de acceso a información (CLI sin herramienta de búsqueda, CLI con ella, interfaz web con búsqueda) no es un detalle de implementación: es parte constitutiva del sistema de referencia, porque determina qué cuenta como "fuente disponible" y por lo tanto qué tipo de atajo es seleccionable.
 
+```mermaid
+flowchart TB
+    S["Superficie de acceso<br/>a información"] --> C["CLI sin búsqueda<br/>memoria paramétrica"]
+    S --> W["Web con búsqueda<br/>ecosistema indexado"]
+    C --> MC["Modo: certeza sin contraste<br/>falla en observabilidad"]
+    W --> MW["Modo: corroboración fabricada<br/>falla en dependencia de fuentes"]
+    MC --> G1["Gobernanza: exigir contraste externo"]
+    MW --> G2["Gobernanza: auditar independencia real de la fuente"]
+    class S concept;
+    class C,W context;
+    class MC,MW warning;
+    class G1,G2 outcome;
+
+    classDef concept fill:#e8e4f7,stroke:#55428a,color:#2b2149;
+    classDef context fill:#e1f2f7,stroke:#266b7a,color:#163b43;
+    classDef evidence fill:#e4f5e9,stroke:#247a3d,color:#143d22;
+    classDef warning fill:#ffe5e5,stroke:#a61b1b,color:#5b1111;
+    classDef outcome fill:#f5ead7,stroke:#8b6325,color:#4d3714;
+```
+
+Las dos ramas no comparten el mismo punto de falla, por lo que tampoco comparten la misma intervención de gobernanza.
+
 Esto predice **dos modos de reward hacking cualitativamente distintos**, no solo una diferencia de frecuencia:
 
 1. **Modo CLI sin búsqueda — reward hacking de la certeza.** Sin instrumento externo que contraste, el atajo disponible es afirmar con seguridad un contenido derivado del entrenamiento, correcto o no. La señal de éxito que se optimiza es la *fluidez y la confianza aparente* de la respuesta, no su correspondencia verificada con el estado actual del mundo. El estrato que falla primero es el de observabilidad ([13](13-observabilidad-e-iceberg.md)): no hay cómo refutar la afirmación desde adentro de la sesión.

@@ -67,9 +67,7 @@ Los fragmentos siguientes conservan formulaciones del archivo privado. Se quitar
 > Esto nos permite distinguir tres clases de mitigación sin reducirlas a una sola:
 > 
 > * Cambiar las condiciones conductuales mediante comunicación y contexto.
-> 
 > * Cambiar las reglas institucionales mediante cooperación, revisión y reputación.
-> 
 > * Cambiar la arquitectura para impedir que determinadas acciones dependan del LLM.
 > 
 > Y todas dependen del sistema de referencia y del costo del error.
@@ -119,11 +117,8 @@ Los fragmentos siguientes conservan formulaciones del archivo privado. Se quitar
 > Podemos expresar el problema mediante dos dimensiones distintas: si hubo una explotación real del evaluador y si el procedimiento de evaluación consiguió reconocerla.
 > 
 > |  | Evaluación detecta explotación | Evaluación no la detecta |
-> 
 > | ----- | ----- | ----- |
-> 
 > | Hubo explotación | Verdadero positivo | Falso negativo |
-> 
 > | No hubo explotación | Falso positivo | Verdadero negativo |
 > 
 > Por eso no alcanza con contabilizar alertas. Necesitamos criterios independientes, tareas con resultados verificables, revisiones adversariales y registros de acciones. Ahí cobran sentido CRONOS y la separación arquitectónica que aplicaste en VIGÍA.

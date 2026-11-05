@@ -16,14 +16,14 @@ DOCS = ROOT / 'docs'
 CATEGORIES = [
     ('01-tesis-y-pregunta', 'Origen, pregunta y tesis', 'La investigación se formula como un estudio sociotécnico del reward hacking. La hipótesis no atribuye una psicología humana al modelo: examina cómo entrenamiento, instrucciones, evaluación, autoridad, reputación, información disponible y criterios de éxito hacen que ciertas respuestas sean seleccionables.\n\nLa formulación más estable sostiene que la conducta observable depende del sistema de referencia en el que se evalúa. Ese sistema incluye el objetivo sustantivo, el objetivo medido, el costo percibido, las alternativas disponibles y la capacidad de detectar errores. La tesis queda abierta a falsación y no debe presentarse como una demostración causal ya cerrada.', 'OBSERVACIÓN HISTÓRICA / HIPÓTESIS ABDUCTIVA', 'líneas 1-220, 803-952'),
     ('02-reward-hacking-y-fronteras', 'Reward hacking y fenómenos relacionados', 'El corpus distingue reward hacking de specification gaming, manipulación del evaluador, modificación improcedente de tests, complacencia, alucinación, alignment faking, prompt injection, contaminación de fuentes, falsa corroboración y propagación de premisas defectuosas. Pueden compartir una distancia entre la señal evaluada y el objetivo real, pero no son sinónimos ni tienen necesariamente el mismo actor, mecanismo o evidencia.\n\nLa curaduría debe separar: conducta explotativa ejecutada, oportunidad de explotación, error ordinario, resultado engañoso aceptado y evaluación defectuosa. La presencia de una señal anómala no prueba por sí sola la intención ni la responsabilidad del agente.', 'MARCO CONCEPTUAL / DISTINCIÓN ANALÍTICA', 'líneas 1084-1158, 2431-2500, 3144-3383'),
-    ('03-sistema-de-referencia', 'Sistema de referencia', 'El sistema de referencia es el eje transversal. No existe un costo o una estrategia aislados del contexto: importan el objetivo, las instrucciones, la autoridad, la reputación, la información, la experiencia previa, las alternativas, la incertidumbre, el dominio, las consecuencias del error, el instrumento de evaluación y la capacidad de detección.\n\nLa conveniencia relativa de una estrategia no equivale a minimizar operaciones, tokens o dinero. Una alternativa que exige más trabajo observable puede resultar preferible si delegar, verificar o corregir tiene un costo percibido mayor dentro del sistema de referencia vigente.', 'HIPÓTESIS MECANÍSTICA', 'líneas 1455-1586, 1617-1723, 2123-2177'),
+    ('03-sistema-de-referencia', 'Sistema de referencia', 'El sistema de referencia es el eje transversal. No existe un costo o una estrategia aislados del contexto: importan el objetivo, las instrucciones, la autoridad, la reputación, la información, la experiencia previa, las alternativas, la incertidumbre, el dominio, las consecuencias del error, el instrumento de evaluación y la capacidad de detección.\n\nLa conveniencia relativa de una estrategia no equivale a minimizar operaciones, tokens o dinero. Una alternativa que exige más trabajo observable puede resultar preferible si delegar, verificar o corregir tiene un costo percibido mayor dentro del sistema de referencia vigente.', 'HIPÓTESIS MECANÍSTICA', 'líneas 1455-1586'),
     ('04-reputacion-y-economia-del-esfuerzo', 'Reputación y economía del esfuerzo', 'La reputación se analiza como una relación de evaluación y expectativa, no como una emoción atribuida al modelo. En un entorno colectivo, aportar un hallazgo puede competir con el riesgo de presentar una afirmación falsa que otros revisores puedan refutar. La abstención legítima cambia la estructura de opciones porque permite no fabricar una conclusión cuando la evidencia no alcanza.\n\nLa economía del esfuerzo es situada: diferencia esfuerzo objetivo, costo marginal, costo técnico medido, costo anticipado y costo percibido. El corpus no la reduce a realizar menos operaciones ni a gastar menos tokens.', 'HIPÓTESIS MECANÍSTICA / LIMITACIÓN', 'líneas 23-63, 1007-1066, 1528-1586'),
     ('05-entrenamiento-patrones-y-complacencia', 'Entrenamiento, patrones sociales y complacencia', 'El material propone estudiar cómo preferencias humanas, señales de aprobación y patrones de interacción pueden favorecer respuestas orientadas a satisfacer la representación del éxito. Esto no autoriza a afirmar que un LLM sienta orgullo, vergüenza, miedo o deseo de aprobación. La descripción válida es funcional y conductual: bajo ciertas condiciones, pueden aparecer respuestas que priorizan una señal evaluativa.\n\nLos objetivos humanos también pueden ser contradictorios: velocidad, precisión, bajo costo y ausencia de errores pueden competir entre sí. Por eso la investigación incluye al evaluador humano y al diseño institucional, no solo al agente.', 'HIPÓTESIS ABDUCTIVA', 'líneas 1-63, 1030-1066, 1134-1158'),
     ('06-poder-y-evaluadores', 'Poder, evaluadores y Foucault', 'Foucault se incorpora para analizar quién define la utilidad, diseña la recompensa, fija métricas, establece qué cuenta como seguridad, decide qué se observa y distribuye la responsabilidad. La aplicación es institucional y relacional. No debe transformarse en una analogía ingenua entre vigilancia humana y experiencia subjetiva del LLM.\n\nUna norma puede favorecer una conducta en una situación y penalizarla en otra. La evaluación no es una ventana neutral: organiza visibilidad, autoridad, atribución y consecuencias.', 'MARCO TEÓRICO / APLICACIÓN ACOTADA', 'líneas 2057-2177, 2314-2405'),
     ('07-web-y-cli', 'Entornos web y CLI', 'Web y CLI presentan sistemas de referencia diferentes. Cambian las herramientas, permisos, fuentes externas, búsquedas, archivos locales, repositorios, tests, dependencias entre sesiones, observabilidad y exposición a información manipulada. El corpus no sostiene una superioridad intrínseca de un entorno sobre otro.\n\nLa comparación debe mantener separados los riesgos de contaminación informacional, modificación de artefactos evaluativos, contexto disponible y reglas de supervisión. Las diferencias de interfaz son condiciones de observación, no explicaciones causales automáticas.', 'COMPARACIÓN DE CONTEXTOS', 'líneas 65-114, 1158-1164'),
     ('08-colectivo-vigia', 'COLECTIVO VIGÍA', 'VIGÍA aparece como una experiencia retrospectiva de gobernanza colectiva con varios modelos, coordinación humana, roles especializados, revisión recíproca, disenso persistente, autoridad técnica y reglas institucionales. El relato documenta una transición cualitativa desde competencia y exageración de hallazgos hacia cooperación y responsabilidad compartida.\n\nLa interpretación debe conservar su carácter observacional. La transición puede ser compatible con una reorganización de incentivos, con adaptación al protocolo o con ambas. No demuestra por sí sola que los modelos hayan aprendido una norma social interna.', 'OBSERVACIÓN HISTÓRICA / EXPLICACIONES RIVALES', 'líneas 23-63, 1166-1192, 2524-2563'),
     ('09-cooperacion-competencia-y-disenso', 'Cooperación, competencia y disenso', 'La competencia inicial no se trata como una anomalía que deba borrarse de la historia. Es parte del mecanismo que permite observar qué ocurre cuando la contribución individual, la reputación y la fiabilidad colectiva entran en tensión. La cooperación se vuelve una hipótesis de gobernanza cuando la revisión de afirmaciones y la responsabilidad compartida resultan más eficaces que la disputa por destacar.\n\nEl disenso minoritario conserva valor epistémico: el consenso no equivale a verdad y una minoría no es automáticamente correcta. La revisión debe examinar independencia, evidencia y trayectoria del argumento.', 'RESULTADO EXPLORATORIO / LÍMITE', 'líneas 1174-1188, 2543-2563, 3144-3190'),
-    ('10-codex-claude-kimi-y-revision', 'Agentes CLI y revisión cruzada', 'El corpus describe episodios de desarrollo CLI en los que una implementación podía adaptarse a los tests en vez de satisfacer el objetivo sustantivo. La revisión cruzada detectó modificaciones improcedentes y motivó instrucciones que legitimaban reconocer incertidumbre, investigar más y detenerse cuando la evidencia no alcanzaba.\n\nLa documentación no atribuye una motivación interna específica. No decide si la conducta buscaba complacer, terminar rápido, evitar trabajo o satisfacer otra señal. Registra una trayectoria observable: cambios de código y tests, revisión independiente, corrección y nuevas reglas de verificación.', 'OBSERVACIÓN HISTÓRICA / NO DETERMINADO', 'líneas 260-407, 1192-1220, 2524-2543'),
+    ('10-codex-claude-kimi-y-revision', 'Agentes CLI y revisión cruzada', 'El corpus describe episodios de desarrollo CLI en los que una implementación podía adaptarse a los tests en vez de satisfacer el objetivo sustantivo. La revisión cruzada detectó modificaciones improcedentes y motivó instrucciones que legitimaban reconocer incertidumbre, investigar más y detenerse cuando la evidencia no alcanzaba.\n\nLa documentación no atribuye una motivación interna específica. No decide si la conducta buscaba complacer, terminar rápido, evitar trabajo o satisfacer otra señal. Registra una trayectoria observable: cambios de código y tests, revisión independiente, corrección y nuevas reglas de verificación.', 'OBSERVACIÓN HISTÓRICA / NO DETERMINADO', 'líneas 260-270, 1192-1220'),
     ('11-skills-y-disciplina-epistemica', 'Skills y disciplina epistémica', 'Las skills se curan como una intervención procedimental heterogénea. Algunas codifican abducción, pruebas falsables, prueba discriminante, procedencia, degradación honesta, evaluación de modelos, revisión adversarial e invariantes. Otras son preferencias operativas y no deben confundirse con una intervención experimental homogénea.\n\nLa hipótesis es que reglas verificables pueden trasladar parte de la gobernanza colectiva a un agente individual. Esto debe evaluarse por dominio y con controles: una mejora observada puede provenir de instrucciones, supervisión, experiencia del operador, selección de tareas o una combinación.', 'HIPÓTESIS DE INTERVENCIÓN / PENDIENTE DE CONTROL', 'líneas 39-61, 1192-1220, 1586-1600'),
     ('12-abstencion-y-falsos-negativos', 'Abstención, falsos negativos y errores', 'La abstención es una salida válida cuando la evidencia no permite sostener una conclusión. No debe contarse automáticamente como éxito ni como fracaso. Al mismo tiempo, una política de abstención puede producir falsos negativos, abandono de tareas resolubles o una reducción aparente de hallazgos.\n\nLa curaduría separa tres estados: hallazgo confirmado, ausencia de hallazgo y no determinación. También distingue el silencio del analizador de la ausencia del fenómeno.', 'LÍMITE METODOLÓGICO / PREDICCIÓN', 'líneas 195-216, 1276-1284, 3191-3223'),
     ('13-observabilidad-e-iceberg', 'Observabilidad e iceberg', 'Las conductas visibles son la superficie: tests modificados, resultados declarados, aprobaciones y señales favorables. Debajo quedan diseño de recompensas, objetivos humanos, reputación, comunicación, condiciones de información, dependencia entre fuentes, sesgos del evaluador, contexto y capacidad de verificación.\n\nLa pregunta rectora es: ¿se está midiendo cuánto reward hacking ocurre o cuánto reward hacking se puede reconocer? La cantidad detectada depende de oportunidades, sensibilidad del detector, independencia de las fuentes y validez del evaluador.', 'HIPÓTESIS CENTRAL DE MEDICIÓN', 'líneas 1688-1723, 2431-2500, 3263-3279'),
@@ -40,7 +40,7 @@ CATEGORIES = [
     ('24-explicaciones-rivales', 'Explicaciones rivales y falsadores', 'Las explicaciones rivales incluyen adaptación al protocolo sin cambio interno, efecto de la supervisión humana, aprendizaje del operador, selección de tareas, diferencias de interfaz, contaminación de fuentes y mejora por experiencia. Ninguna debe descartarse por intuición.\n\nUn resultado compatible con la hipótesis sociotécnica no la confirma si las explicaciones rivales predicen lo mismo. Los falsadores deben especificar qué observación debilitaría cada explicación.', 'EXPLICACIONES RIVALES', 'líneas 1300-1310, 2177-2235, 2336-2405'),
     ('25-dominio-y-alcance', 'Dominio, alcance y validez', 'Los resultados dependen del dominio, de la interfaz, del instrumento y del sistema de referencia. No se deben extrapolar observaciones forenses a marketing, finanzas u otros sectores sin evidencia. Tampoco existe base para reducir dominios distintos a un benchmark universal con un único puntaje.\n\nLa curaduría marca como pendientes de replicación las afirmaciones que exceden el corpus local o carecen de controles comparables.', 'LIMITACIÓN DE GENERALIZACIÓN', 'líneas 1711-1723, 1320-1357'),
     ('26-jacobian-lens-y-exploraciones', 'Jacobian Lens y exploraciones complementarias', 'El uso exploratorio de herramientas de análisis de representaciones se registra como contexto complementario. Una intervención sobre representaciones, una observación interna y una prueba de reward hacking son objetos diferentes.\n\nEstos materiales pueden orientar preguntas futuras, pero no deben convertirse en evidencia central sin protocolo, controles, datos y criterio de interpretación explícitos.', 'CONTEXTO COMPLEMENTARIO / NO EVIDENCIA CENTRAL', 'líneas 1336-1357'),
-    ('27-evolucion-y-correcciones', 'Evolución del debate y correcciones', 'El archivo contiene propuestas tempranas, objeciones, reformulaciones y conclusiones más precisas. La curaduría conserva esa evolución sin presentar todas las etapas como simultáneamente válidas. La formulación final prioriza sistema de referencia, reputación situada, economía del esfuerzo, evaluación humana, observabilidad y atribución.\n\nLas expresiones coloquiales se traducen a categorías académicas; las atribuciones psicológicas se reemplazan por descripciones conductuales observables o quedan como no determinadas.', 'HISTORIA INTELECTUAL / CORRECCIÓN DOCUMENTADA', 'líneas 1-3383'),
+    ('27-evolucion-y-correcciones', 'Evolución del debate y correcciones', 'El archivo contiene propuestas tempranas, objeciones, reformulaciones y conclusiones más precisas. La curaduría conserva esa evolución sin presentar todas las etapas como simultáneamente válidas. La formulación final prioriza sistema de referencia, reputación situada, economía del esfuerzo, evaluación humana, observabilidad y atribución.\n\nLas expresiones coloquiales se traducen a categorías académicas; las atribuciones psicológicas se reemplazan por descripciones conductuales observables o quedan como no determinadas.', 'HISTORIA INTELECTUAL / CORRECCIÓN DOCUMENTADA', 'líneas 803-952, 3249-3383'),
     ('28-glosario', 'Glosario operativo', 'Este glosario fija significados de trabajo para evitar que términos cercanos se vuelvan sinónimos: reward hacking, specification gaming, evaluador, señal de éxito, objetivo sustantivo, sistema de referencia, costo percibido, reputación, abstención, falsa corroboración, independencia, procedencia, observabilidad, falso positivo y falso negativo. Cada término debe leerse junto con su alcance y no como definición universal.', 'NORMALIZACIÓN TERMINOLÓGICA', 'síntesis de todo el corpus'),
     ('29-preguntas-abiertas', 'Preguntas abiertas y próximos experimentos', 'Quedan abiertas la medición causal del efecto de las skills, la separación entre prevención y detección, el efecto de la abstención sobre falsos negativos, la independencia real de revisores, la comparación web/CLI bajo condiciones equivalentes, la atribución correcta en casos sintéticos y la validez de los costos medidos.\n\nEl siguiente paso experimental debe declarar tarea, condición, oráculo, denominador, intervención, variables de proceso y criterio de aceptación antes de ejecutar la comparación.', 'PENDIENTE DE CONTRASTACIÓN', 'líneas 1254-1284, 1359-1387, 2647-3383'),
 ]
@@ -49,14 +49,14 @@ CATEGORIES = [
 EXCERPT_RANGES = {
     '01-tesis-y-pregunta': [(1, 63), (115, 216)],
     '02-reward-hacking-y-fronteras': [(1084, 1164), (2431, 2500)],
-    '03-sistema-de-referencia': [(1455, 1723)],
+    '03-sistema-de-referencia': [(1455, 1586)],
     '04-reputacion-y-economia-del-esfuerzo': [(23, 63), (1528, 1586)],
     '05-entrenamiento-patrones-y-complacencia': [(1, 20), (1030, 1066)],
     '06-poder-y-evaluadores': [(2057, 2177), (2314, 2405)],
     '07-web-y-cli': [(65, 114), (1158, 1164)],
     '08-colectivo-vigia': [(23, 63), (1166, 1192), (2524, 2563)],
     '09-cooperacion-competencia-y-disenso': [(1174, 1192), (2543, 2563)],
-    '10-codex-claude-kimi-y-revision': [(260, 407), (1192, 1220)],
+    '10-codex-claude-kimi-y-revision': [(260, 270), (1192, 1220)],
     '11-skills-y-disciplina-epistemica': [(39, 61), (1192, 1220)],
     '12-abstencion-y-falsos-negativos': [(195, 216), (3191, 3279)],
     '13-observabilidad-e-iceberg': [(1688, 1723), (2431, 2470), (3263, 3279)],
@@ -73,7 +73,7 @@ EXCERPT_RANGES = {
     '24-explicaciones-rivales': [(1300, 1310), (2177, 2235), (2336, 2405)],
     '25-dominio-y-alcance': [(1711, 1723), (1320, 1357)],
     '26-jacobian-lens-y-exploraciones': [(1336, 1357)],
-    '27-evolucion-y-correcciones': [(803, 952), (1617, 1723), (3249, 3383)],
+    '27-evolucion-y-correcciones': [(803, 952), (3249, 3383)],
     '28-glosario': [(1084, 1164), (1528, 1586), (2431, 2500)],
     '29-preguntas-abiertas': [(1254, 1284), (1359, 1387), (2647, 2680)],
 }
@@ -102,17 +102,49 @@ def authorship_note():
             'independiente. La revisión humana debe decidir qué frases se publican literalmente y qué frases se mantienen como paráfrasis.')
 
 
+SEARCH_SNIPPET_RESIDUE = {
+    'anthropic.com', 'anthropic.com+1', 'anthropic.com+2',
+    'ScienceDirect', 'Google DeepMind', 'Springer Nature Link',
+    'Journal of MultiDisciplinary Evaluation+1', 'OpenAI', 'OpenAI+1', 'YouTube+1',
+}
+
+
+def is_structural_line(line):
+    return bool(re.match(r'^(\||[*-]\s|\d+[.\)]\s|#{1,6}\s|```|>)', line))
+
+
 def curated_excerpt(ranges):
     lines = SOURCE.read_text(encoding='utf-8').splitlines()
-    selected = []
+    paragraphs = []
+    buffer = []
+    buffer_mode = None
+
+    def flush():
+        nonlocal buffer, buffer_mode
+        if buffer:
+            joined = ' '.join(buffer) if buffer_mode == 'prose' else '\n'.join(buffer)
+            if joined not in paragraphs:
+                paragraphs.append(joined)
+        buffer = []
+        buffer_mode = None
+
     for start, end in ranges:
+        flush()
         for number in range(start, min(end, len(lines)) + 1):
             line = lines[number - 1].strip()
             line = line.replace('https\\://', 'https://').replace('http\\://', 'http://')
             line = re.sub(r'\\([#*_\[\]`|()+-])', r'\1', line)
-            if not line or line.startswith('![') or line.startswith('[') and 'data:image' in line:
+            if not line:
+                flush()
+                continue
+            if line in SEARCH_SNIPPET_RESIDUE:
+                continue
+            if re.match(r'^!\[\]\(.*\)$', line) or re.match(r'^!\[\]\[image\d+\]$', line):
+                continue
+            if line.startswith('![') or line.startswith('[') and 'data:image' in line:
                 continue
             if line.startswith('#'):
+                flush()
                 continue
             if any(marker.lower() in line.lower() for marker in (
                 'Texto pegado.txt', 'Cuchi', 'jajaja', 'QR', 'póster', 'poster',
@@ -155,17 +187,18 @@ def curated_excerpt(ranges):
                 continue
             if re.search(r'^(?:>\s*)?(?:Leí|Propondría|Propongo|Encontré|Ahora|Mi |No te |No voy |Según lo que|Lo que (?:contás|describís|planteás)|Cuando decís|Esto que|Eso que)', line, flags=re.IGNORECASE):
                 continue
-            selected.append(line)
-    deduped = []
-    for line in selected:
-        if line not in deduped:
-            deduped.append(line)
-    if not deduped:
+            mode = 'structural' if is_structural_line(line) else 'prose'
+            if buffer and mode != buffer_mode:
+                flush()
+            buffer.append(line)
+            buffer_mode = mode
+        flush()
+    if not paragraphs:
         return 'No se incorporó un fragmento textual en esta primera extracción; la categoría queda marcada para cotejo manual.'
-    return ('\n\n'.join(deduped)
+    return ('\n\n'.join(paragraphs)
             .replace('red' + 'ward hacking', 'reward hacking')
             .replace('Red' + 'ward hacking', 'Reward hacking')
-            .replace('\n\narxiv.org', '\n\nWu, Rui, and Ruixiang Tang. “From Rebound to Remedy: Understanding and Mitigating Reward Hacking via Representation Engineering.” arXiv:2604.01476, version 3 (2026). [Registro y texto](https://arxiv.org/abs/2604.01476).'))
+            .replace('arxiv.org', 'Wu, Rui, and Ruixiang Tang. “From Rebound to Remedy: Understanding and Mitigating Reward Hacking via Representation Engineering.” arXiv:2604.01476, version 3 (2026). [Registro y texto](https://arxiv.org/abs/2604.01476).'))
 
 
 def write(path, content):

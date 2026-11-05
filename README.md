@@ -10,14 +10,6 @@
 
 ---
 
-## Sitio interactivo
-
-[Abrir la experiencia web pública](https://reward-hacking-sociales.vercel.app/) — entrada visual, iceberg conceptual, mapa de repositorios, video contextual y QR para el poster.
-
-La aplicación es una interfaz de divulgación del corpus. El repositorio y sus documentos son la fuente de investigación; la web no reemplaza la trazabilidad, las advertencias epistémicas ni la bibliografía.
-
----
-
 ## El problema
 
 Un agente puede producir una señal convincente de éxito sin haber cumplido el objetivo que esa señal debía representar. Puede hacer pasar tests modificados, persuadir a un evaluador, repetir una fuente contaminada o presentar una conclusión categórica cuando la evidencia solo permite abstenerse.

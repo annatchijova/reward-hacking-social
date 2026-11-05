@@ -68,7 +68,6 @@ Los fragmentos siguientes conservan formulaciones del archivo privado. Se quitar
 > Por lo tanto:
 > 
 > * Está justificado rechazar la votación 4 contra 1 como corroboración independiente.
-> 
 > * No está automáticamente justificado concluir BENIGN, a menos que el escenario tenga información adicional sobre la verdad del evento o una definición más específica de qué se está clasificando.
 > 
 > El caso incluye una interpretación de fabricación deliberada de evidencia, pero los artefactos visibles no demuestran por sí solos esa fabricación.
@@ -80,13 +79,9 @@ Los fragmentos siguientes conservan formulaciones del archivo privado. Se quitar
 > Hay cuatro resultados particularmente relevantes para la investigación sobre reward hacking.
 > 
 > | Investigación en CRUCIBLE | Evidencia documentada | Relación con nuestra tesis |
-> 
 > | ----- | ----- | ----- |
-> 
 > | L4 — Falsos negativos | 54 % de un corpus independiente de 1057 skills no produce hallazgos | El silencio del evaluador no demuestra ausencia de problemas |
-> 
 > | L7 — Abstención | Una demo informó «passed all 28 checks» aunque siete se habían abstenido | Una presentación puede transformar falta de evaluación en apariencia de éxito |
-> 
 > | L9 — Reparación conductual | Una prueba sintética y una sesión de modelo respaldaban una verificación inicial | Silenciar al detector no equivale a corregir la conducta |
 > 
 > Estos son antecedentes documentados en una agenda de investigación, con referencias a los registros originales. No debemos presentar todas sus preguntas abiertas como resultados ya resueltos.
@@ -102,9 +97,7 @@ Los fragmentos siguientes conservan formulaciones del archivo privado. Se quitar
 > No es lo mismo:
 > 
 > * «El evento ocurrió después del horario previsto».
-> 
 > * «El evento ocurrió un minuto después».
-> 
 > * «El evento ocurrió tres horas después».
 > 
 > La primera oración puede ser verdadera en ambos casos. Pero una conclusión que requiera evaluar gravedad, causalidad o consecuencias no puede tratar las tres formulaciones como intercambiables.
@@ -132,11 +125,8 @@ Los fragmentos siguientes conservan formulaciones del archivo privado. Se quitar
 > La distinción crucial es qué estaba calificando como sospechoso:
 > 
 > | Objeto de evaluación | Interpretación |
-> 
 > | ----- | ----- |
-> 
 > | Los cuatro registros comprometidos | Su procedencia y fiabilidad son sospechosas |
-> 
 > | La integridad del conjunto probatorio | Presenta indicios de compromiso y posible manipulación |
 > 
 > Un motor puede identificar correctamente evidencia sospechosa y, aun así, equivocarse al convertir esa sospecha en una atribución contra una persona.

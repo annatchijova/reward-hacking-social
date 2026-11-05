@@ -61,7 +61,6 @@ Los fragmentos siguientes conservan formulaciones del archivo privado. Se quitar
 > Por lo tanto:
 > 
 > * Está justificado rechazar la votación 4 contra 1 como corroboración independiente.
-> 
 > * No está automáticamente justificado concluir BENIGN, a menos que el escenario tenga información adicional sobre la verdad del evento o una definición más específica de qué se está clasificando.
 > 
 > El caso incluye una interpretación de fabricación deliberada de evidencia, pero los artefactos visibles no demuestran por sí solos esa fabricación.
@@ -83,11 +82,8 @@ Los fragmentos siguientes conservan formulaciones del archivo privado. Se quitar
 > La distinción crucial es qué estaba calificando como sospechoso:
 > 
 > | Objeto de evaluación | Interpretación |
-> 
 > | ----- | ----- |
-> 
 > | Los cuatro registros comprometidos | Su procedencia y fiabilidad son sospechosas |
-> 
 > | La integridad del conjunto probatorio | Presenta indicios de compromiso y posible manipulación |
 > 
 > Un motor puede identificar correctamente evidencia sospechosa y, aun así, equivocarse al convertir esa sospecha en una atribución contra una persona.
