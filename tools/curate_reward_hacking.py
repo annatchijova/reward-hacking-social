@@ -151,7 +151,7 @@ def curated_excerpt(ranges):
                 '28 de octubre', '30 por la mañana', 'Google Drive', 'Vercel',
                 'Anna Tchijova', 'Annia Tchijova', 'Tchijova', 'github.com/annatchijova',
                 'la conversación', 'meses de conversaciones', 'esto entre nosotros',
-                'hackathon de OpenAI', 'mañana', 'orgente', 'revisé el inventario',
+                'project-sprint de OpenAI', 'mañana', 'orgente', 'revisé el inventario',
                 'acabás', 'acabaste', 'no organizaste', 'permitiste', 'tu segunda respuesta',
                 'tu tesis', 'tu sistema', 'tu restricción', 'tu argumento', 'tu teoría',
                 'lo que vos', 'lo que decís', 'venís sosteniendo', 'relatás', 'compartiste',
